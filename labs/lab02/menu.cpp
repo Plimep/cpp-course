@@ -28,28 +28,32 @@ int main() {
         cout << "0.Exit" << std::endl;
         cout << "your choice ";
         cin >> num;
-        if (num == 1) {
-            cout << "Enter the radius of the circle: ";
-            cin >> radius;
-            area = PI * radius * radius;
-            cout << "The area of the circle with radius " << radius << "is" << area << std::endl;
-        } else if (num == 2) {
-            cout << "Enter the length of the circle: ";
-            cin >> length;
-            cout << "Enter the width of the circle: ";
-            cin >> width;
-            area = length * width;
-            cout << "The area of the rectangle with length " << length << " and width " << width << "is" << area << std::endl;
-        } else if (num == 3) {
-            cout << "Enter the base of the circle: ";
-            cin >> base;
-            cout << "Enter the height of the circle: ";
-            cin >> height;
-            area = 0.5 * base * height;
-            cout << "The area of the triangle with base " << base << " and height " << height << "is" << area << std::endl;
-        } else {
-            cout << "invalid input";
-        }
+        switch (num) {
+            case 1:
+                cout << "Enter the radius of the circle: ";
+                cin >> radius;
+                area = PI * radius * radius;
+                cout << "The area of the circle with radius " << radius << " is " << area << std::endl;
+                break;
+            case 2:
+                cout << "Enter the length of the rectangle: ";
+                cin >> length;
+                cout << "Enter the width of the rectangle: ";
+                cin >> width;
+                area = length * width;
+                cout << "The area of the rectangle with length " << length << " and width " << width << " is " << area << std::endl;
+                break;
+            case 3:
+                cout << "Enter the base of the triangle: ";
+                cin >> base;
+                cout << "Enter the height of the triangle: ";
+                cin >> height;
+                area = 0.5 * base * height;
+                cout << "The area of the triangle with base " << base << " and height " << height << " is " << area << std::endl;
+                break;
+            default:
+                cout << "invalid input" << std::endl;
+            }
     }
     while (num != 0);
     cout << "Exiting" << std::endl;
